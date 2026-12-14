@@ -15,7 +15,7 @@ A doctor-consultation mobile app for Android and iOS, built with **React Native*
 - **Doctors**: browse doctor categories, see top-rated doctors (ordered by rating), and open doctor profiles
 - **Real-time chat**: one-to-one patient ↔ doctor chat on Firebase Realtime Database `on('value')` listeners. The message list groups messages by date, and the inbox shows the latest message for each conversation
 - **News** loaded from the database, plus a hospitals screen
-- Loading overlay and flash-message error handling shared across the app via Redux
+- Global loading overlay (Redux) and consistent flash-message error handling
 
 ## Tech stack
 
